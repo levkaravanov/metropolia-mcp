@@ -43,8 +43,6 @@ The expected result is `demo-020`, **Developer internship in Espoo — Example S
 
 In the successful check, Claude called `search_notifications` with `developer internship Espoo`, then `get_notification` with `demo-020`. It returned the full body, source URL and metadata. Expand **Used Metropolia MCP integration, loaded tools** to inspect the calls and their responses.
 
-![Claude showing its search and full-source retrieval tools with the result](../screenshots/claude-success.jpg)
-
 ## Troubleshooting
 
 - If the server is idle, open the [demo website](https://metropolia-mcp.onrender.com), wait about a minute and retry **Connect**.
@@ -61,3 +59,5 @@ The Messages API offers an additional MCP integration path. The verification rec
 ## Student scenario with dates
 
 See the [student notification briefing](student-scenario.md) for a repeatable profile-based prompt, dated screenshots and read/unread limitations.
+
+![Claude student briefing with publication dates and deadlines](../screenshots/claude-student-briefing.jpg)

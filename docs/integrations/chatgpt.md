@@ -41,8 +41,6 @@ The expected result is `demo-020`, **Developer internship in Espoo — Example S
 
 The successful check covered search followed by full-source retrieval and a source link. Expand the activity summary above the response to inspect the work performed. All three tools are available through the connector, including `list_courses`.
 
-![ChatGPT finding demo-020 and returning its full source text](../screenshots/chatgpt-success.jpg)
-
 ## Troubleshooting
 
 - If connecting or calling a tool times out after inactivity, open the demo website, wait about a minute and retry. Render Free suspends idle instances.
@@ -58,3 +56,5 @@ The successful check covered search followed by full-source retrieval and a sour
 ## Student scenario with dates
 
 See the [student notification briefing](student-scenario.md) for a repeatable profile-based prompt, dated screenshots and read/unread limitations.
+
+![ChatGPT student briefing with publication dates and deadlines](../screenshots/chatgpt-student-briefing.jpg)

@@ -74,14 +74,6 @@ Use only this demo connector and answer in English.
 
 The verified result is `demo-020`, **Developer internship in Espoo — Example Studio**. Both clients retrieved its full text and returned a link to the [source page](https://metropolia-mcp.onrender.com/sources/demo-020). The employer and opportunity are fictional.
 
-### ChatGPT
-
-![Successful search and source retrieval in ChatGPT](docs/screenshots/chatgpt-success.jpg)
-
-### Claude
-
-![Successful search and source retrieval in Claude](docs/screenshots/claude-success.jpg)
-
 ### Student notification briefing
 
 A [student scenario](docs/integrations/student-scenario.md) asks for useful notifications based on a stated course and internship interests, with dates and source links. Both clients explain that the demo does not track read/unread status.
