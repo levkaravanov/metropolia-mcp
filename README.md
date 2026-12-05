@@ -9,7 +9,7 @@ A Flask-based MCP server for searching university announcements and coursework w
 
 ## Project status
 
-The MCP server and Flask source website are deployed on Render Free using the bundled fictional JSON corpus. The public endpoint has passed SDK discovery and tool-call checks. Connections in ChatGPT and Claude remain pending.
+The MCP server and Flask source website are deployed on Render Free using the bundled fictional JSON corpus. Search and full-source retrieval were verified in both ChatGPT and Claude on 5 December 2026 using MCP Python SDK 1.30.0.
 
 The demo uses No authentication. Runtime sanitizing and authorization for restricted data are proposed in the security document.
 
@@ -36,7 +36,7 @@ src/metropolia_mcp/   Application package, with web, mcp, search and data module
  data/demo/          Fictional demo corpus and provenance notes
  docs/               Current English implementation specification
  docs/integrations/  Client connection instructions and verification status
- docs/screenshots/   Screenshots to be added after implementation
+ docs/screenshots/   Successful ChatGPT and Claude usage
  scripts/            Firestore import and validation script
  tests/              Focused service tests
 ```
@@ -52,6 +52,32 @@ Missing dates and course mappings must remain unknown or be explicitly marked as
 See [setup instructions](docs/setup.md) for local launch and Firestore configuration.
 
 - [Public demo](https://metropolia-mcp.onrender.com)
-- MCP endpoint — `https://metropolia-mcp.onrender.com/mcp/`
+- MCP endpoint — `https://metropolia-mcp.onrender.com/mcp`
 
-Render Free can take about a minute to wake after inactivity. The deployed service currently reads JSON. The Firestore dataset and server-side reading have been verified separately. Client screenshots will be added after testing in ChatGPT and Claude.
+Render Free can take about a minute to wake after inactivity. The deployed service currently reads JSON. The Firestore dataset and server-side reading have been verified separately.
+
+## Connect and try it
+
+Use `https://metropolia-mcp.onrender.com/mcp` with **No authentication** in ChatGPT or **No sign-in** in Claude.
+
+- **ChatGPT** — open **Plugins → Add → Add custom MCP server**, enter the URL and create the plugin. Open **Try in chat**. Follow the [ChatGPT connection guide](docs/integrations/chatgpt.md).
+- **Claude** — open **Plugins → Add → Add custom connector**, enter the URL and choose **No sign-in**. Select **Connect**, then enable Metropolia MCP in your chat. Follow the [Claude connection guide](docs/integrations/claude.md).
+
+Ask the connected client to search and then read a full source.
+
+```text
+Use Metropolia MCP to find developer internship announcements in Espoo.
+Search first, then retrieve the full text of the most relevant source.
+Return its ID, title, full original text and source link.
+Use only this demo connector and answer in English.
+```
+
+The verified result is `demo-020`, **Developer internship in Espoo — Example Studio**. Both clients retrieved its full text and returned a link to the [source page](https://metropolia-mcp.onrender.com/sources/demo-020). The employer and opportunity are fictional.
+
+### ChatGPT
+
+![Successful search and source retrieval in ChatGPT](docs/screenshots/chatgpt-success.jpg)
+
+### Claude
+
+![Successful search and source retrieval in Claude](docs/screenshots/claude-success.jpg)
