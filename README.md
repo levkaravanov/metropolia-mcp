@@ -81,3 +81,11 @@ The verified result is `demo-020`, **Developer internship in Espoo — Example S
 ### Claude
 
 ![Successful search and source retrieval in Claude](docs/screenshots/claude-success.jpg)
+
+### Student notification briefing
+
+A [student scenario](docs/integrations/student-scenario.md) asks for useful notifications based on a stated course and internship interests, with dates and source links. Both clients explain that the demo does not track read/unread status.
+
+![ChatGPT student briefing with dates](docs/screenshots/chatgpt-student-briefing.jpg)
+
+![Claude student briefing with dates](docs/screenshots/claude-student-briefing.jpg)

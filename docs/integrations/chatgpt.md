@@ -54,3 +54,7 @@ The successful check covered search followed by full-source retrieval and a sour
 
 - [OpenAI custom MCP server guide](https://developers.openai.com/api/docs/guides/custom-mcp-server)
 - [Connect and test a plugin](https://developers.openai.com/plugins/deploy/connect-chatgpt)
+
+## Student scenario with dates
+
+See the [student notification briefing](student-scenario.md) for a repeatable profile-based prompt, dated screenshots and read/unread limitations.

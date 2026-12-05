@@ -57,3 +57,7 @@ In the successful check, Claude called `search_notifications` with `developer in
 Claude also provides **Upload plugin** for `.zip` and `.plugin` archives. Such a package can declare an MCP connector in its manifest and configuration. The verified web setup above uses the custom-connector URL flow. A distributable plugin archive remains future work. [Claude plugins](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
 
 The Messages API offers an additional MCP integration path. The verification recorded here was performed in the user-facing Claude web client. [Anthropic MCP connector API](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector)
+
+## Student scenario with dates
+
+See the [student notification briefing](student-scenario.md) for a repeatable profile-based prompt, dated screenshots and read/unread limitations.
