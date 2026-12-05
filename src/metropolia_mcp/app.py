@@ -13,7 +13,10 @@ from mcp.server.fastmcp import FastMCP
 from mcp.server.transport_security import TransportSecuritySettings
 from mcp.types import ToolAnnotations
 from starlette.applications import Starlette
+from starlette.middleware import Middleware
 from starlette.routing import Mount
+
+from metropolia_mcp.mcp.routing import MCPPathMiddleware
 
 ROOT = Path(__file__).resolve().parents[2]
 BASE_URL = os.getenv("PUBLIC_BASE_URL", "http://localhost:8000").rstrip("/")
@@ -170,4 +173,4 @@ async def lifespan(app):
 app = Starlette(routes=[
     Mount("/mcp", app=mcp.streamable_http_app()),
     Mount("/", app=WsgiToAsgi(web)),
-], lifespan=lifespan)
+], lifespan=lifespan, middleware=[Middleware(MCPPathMiddleware)])

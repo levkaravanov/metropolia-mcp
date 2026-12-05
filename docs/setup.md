@@ -35,7 +35,7 @@ python3 -m venv .venv
 .venv/bin/uvicorn metropolia_mcp.app:app --host 127.0.0.1 --port 8000
 ```
 
-Local tools endpoint is http://localhost:8000/mcp/ (include the trailing slash).
+Local tools endpoint is http://localhost:8000/mcp. Both /mcp and /mcp/ are accepted without a redirect.
 The default backend reads the bundled JSON. Configuration variables are documented in
 .env.example. Export variables in the process environment before launch.
 
