@@ -21,10 +21,10 @@ The tools are `search_notifications`, `get_notification` and `list_courses`. The
 
 ## Documentation
 
-- [English product requirements](docs/en/product.md)
-- [Architecture and tool contracts](docs/en/architecture.md)
-- [Security and proposed authorization](docs/en/security.md)
-- [Setup and deployment plan](docs/en/setup.md)
+- [English product requirements](docs/product.md)
+- [Architecture and tool contracts](docs/architecture.md)
+- [Security and proposed authorization](docs/security.md)
+- [Setup and deployment plan](docs/setup.md)
 - [ChatGPT connection](docs/integrations/chatgpt.md)
 - [Claude connection](docs/integrations/claude.md)
 - [Demo dataset and processing notes](data/demo/README.md)
@@ -34,7 +34,7 @@ The tools are `search_notifications`, `get_notification` and `list_courses`. The
 ```text
 src/metropolia_mcp/   Application package, with web, mcp, search and data modules
  data/demo/          Fictional demo corpus and provenance notes
- docs/en/            Current English implementation specification
+ docs/               Current English implementation specification
  docs/integrations/  Client connection instructions and verification status
  docs/screenshots/   Screenshots to be added after implementation
  scripts/            Firestore import and validation script
@@ -49,7 +49,7 @@ Missing dates and course mappings must remain unknown or be explicitly marked as
 
 ## Running the project
 
-See [setup instructions](docs/en/setup.md) for local launch and Firestore configuration.
+See [setup instructions](docs/setup.md) for local launch and Firestore configuration.
 
 - [Public demo](https://metropolia-mcp.onrender.com)
 - MCP endpoint — `https://metropolia-mcp.onrender.com/mcp/`
