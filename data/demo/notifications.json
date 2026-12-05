@@ -1,0 +1,1416 @@
+{
+  "description": "Fully fictional student prototype dataset. All people, course messages, tasks and opportunities are invented.",
+  "records": [
+    {
+      "id": "demo-001",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 1",
+      "body": "The next Web Application Foundations workshop explores example 1. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-002",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 1",
+      "body": "The next Data Exploration workshop explores example 1. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-003",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 1",
+      "body": "The next Mobile Interfaces workshop explores example 1. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-004",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 2",
+      "body": "The next Web Application Foundations workshop explores example 2. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-005",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 2",
+      "body": "The next Data Exploration workshop explores example 2. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-006",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 2",
+      "body": "The next Mobile Interfaces workshop explores example 2. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-007",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 3",
+      "body": "The next Web Application Foundations workshop explores example 3. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-008",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 3",
+      "body": "The next Data Exploration workshop explores example 3. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-009",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 3",
+      "body": "The next Mobile Interfaces workshop explores example 3. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-010",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 4",
+      "body": "The next Web Application Foundations workshop explores example 4. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-011",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 4",
+      "body": "The next Data Exploration workshop explores example 4. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-012",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 4",
+      "body": "The next Mobile Interfaces workshop explores example 4. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-013",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 5",
+      "body": "The next Web Application Foundations workshop explores example 5. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-014",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 5",
+      "body": "The next Data Exploration workshop explores example 5. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-015",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 5",
+      "body": "The next Mobile Interfaces workshop explores example 5. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-016",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 6",
+      "body": "The next Web Application Foundations workshop explores example 6. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-017",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 6",
+      "body": "The next Data Exploration workshop explores example 6. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-018",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 6",
+      "body": "The next Mobile Interfaces workshop explores example 6. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-019",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 7",
+      "body": "The next Web Application Foundations workshop explores example 7. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-020",
+      "type": "announcement",
+      "title": "Developer internship in Espoo — Example Studio",
+      "body": "Example Studio is a fictional employer offering a demonstration developer internship in Espoo. The example role involves Python, web interfaces and teamwork. This opportunity exists only in this demo.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-021",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 7",
+      "body": "The next Mobile Interfaces workshop explores example 7. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-022",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 8",
+      "body": "The next Web Application Foundations workshop explores example 8. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-023",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 8",
+      "body": "The next Data Exploration workshop explores example 8. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-024",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 8",
+      "body": "The next Mobile Interfaces workshop explores example 8. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-025",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 9",
+      "body": "The next Web Application Foundations workshop explores example 9. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-026",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 9",
+      "body": "The next Data Exploration workshop explores example 9. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-027",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 9",
+      "body": "The next Mobile Interfaces workshop explores example 9. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-028",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 10",
+      "body": "The next Web Application Foundations workshop explores example 10. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-029",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 10",
+      "body": "The next Data Exploration workshop explores example 10. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-030",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 10",
+      "body": "The next Mobile Interfaces workshop explores example 10. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-031",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 11",
+      "body": "The next Web Application Foundations workshop explores example 11. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-032",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 11",
+      "body": "The next Data Exploration workshop explores example 11. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-033",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 11",
+      "body": "The next Mobile Interfaces workshop explores example 11. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-034",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 12",
+      "body": "The next Web Application Foundations workshop explores example 12. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-035",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 12",
+      "body": "The next Data Exploration workshop explores example 12. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-036",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 12",
+      "body": "The next Mobile Interfaces workshop explores example 12. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-037",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 13",
+      "body": "The next Web Application Foundations workshop explores example 13. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-038",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 13",
+      "body": "The next Data Exploration workshop explores example 13. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-039",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 13",
+      "body": "The next Mobile Interfaces workshop explores example 13. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-040",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 14",
+      "body": "The next Web Application Foundations workshop explores example 14. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-041",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 14",
+      "body": "The next Data Exploration workshop explores example 14. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-042",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 14",
+      "body": "The next Mobile Interfaces workshop explores example 14. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-043",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 15",
+      "body": "The next Web Application Foundations workshop explores example 15. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-044",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 15",
+      "body": "The next Data Exploration workshop explores example 15. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-045",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 15",
+      "body": "The next Mobile Interfaces workshop explores example 15. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-046",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 16",
+      "body": "The next Web Application Foundations workshop explores example 16. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-047",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 16",
+      "body": "The next Data Exploration workshop explores example 16. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-048",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 16",
+      "body": "The next Mobile Interfaces workshop explores example 16. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-049",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 17",
+      "body": "The next Web Application Foundations workshop explores example 17. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-050",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 17",
+      "body": "The next Data Exploration workshop explores example 17. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-051",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 17",
+      "body": "The next Mobile Interfaces workshop explores example 17. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-052",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 18",
+      "body": "The next Web Application Foundations workshop explores example 18. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-053",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 18",
+      "body": "The next Data Exploration workshop explores example 18. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-054",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 18",
+      "body": "The next Mobile Interfaces workshop explores example 18. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-055",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 19",
+      "body": "The next Web Application Foundations workshop explores example 19. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-056",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 19",
+      "body": "The next Data Exploration workshop explores example 19. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-057",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 19",
+      "body": "The next Mobile Interfaces workshop explores example 19. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-058",
+      "type": "announcement",
+      "title": "Web Application Foundations: learning update 20",
+      "body": "The next Web Application Foundations workshop explores example 20. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-059",
+      "type": "announcement",
+      "title": "Data Exploration: learning update 20",
+      "body": "The next Data Exploration workshop explores example 20. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-060",
+      "type": "announcement",
+      "title": "Mobile Interfaces: learning update 20",
+      "body": "The next Mobile Interfaces workshop explores example 20. Bring a question about your practice project. Students can compare approaches and discuss their reasoning.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-061",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 21",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-062",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 21",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-063",
+      "type": "assignment",
+      "title": "Mobile Interfaces: practice task 21",
+      "body": "Build a small example for Mobile Interfaces. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-064",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 22",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-065",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 22",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-066",
+      "type": "assignment",
+      "title": "Mobile Interfaces: practice task 22",
+      "body": "Build a small example for Mobile Interfaces. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-067",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 23",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-068",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 23",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-069",
+      "type": "assignment",
+      "title": "Mobile Interfaces: practice task 23",
+      "body": "Build a small example for Mobile Interfaces. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-070",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 24",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-071",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 24",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-072",
+      "type": "assignment",
+      "title": "Mobile Interfaces: practice task 24",
+      "body": "Build a small example for Mobile Interfaces. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-073",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 25",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-074",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 25",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-075",
+      "type": "assignment",
+      "title": "Mobile Interfaces: practice task 25",
+      "body": "Build a small example for Mobile Interfaces. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-076",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 26",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-077",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 26",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-078",
+      "type": "assignment",
+      "title": "Mobile Interfaces: practice task 26",
+      "body": "Build a small example for Mobile Interfaces. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-079",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 27",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-080",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 27",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-081",
+      "type": "assignment",
+      "title": "Mobile Interfaces: practice task 27",
+      "body": "Build a small example for Mobile Interfaces. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Jamie Sample",
+      "course_id": "demo-mobile",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-082",
+      "type": "assignment",
+      "title": "Web Application Foundations: practice task 28",
+      "body": "Build a small example for Web Application Foundations. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Mira Sample",
+      "course_id": "demo-web",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    },
+    {
+      "id": "demo-083",
+      "type": "assignment",
+      "title": "Data Exploration: practice task 28",
+      "body": "Build a small example for Data Exploration. Explain one design choice and include instructions for running your example. Discuss what you would improve next.",
+      "author": "Alex Sample",
+      "course_id": "demo-data",
+      "published_at": null,
+      "updated_at": null,
+      "due_at": null,
+      "audience": "Fictional demo students",
+      "workspace_id": null,
+      "source_url": null,
+      "provenance": {
+        "all_fields": "synthetic"
+      }
+    }
+  ]
+}

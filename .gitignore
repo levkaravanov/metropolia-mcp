@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+
+# Private source exports
+oma-full-private.json
+oma-notifications-2026-12-05.json
+private/
+data/raw/
+
+# Local files
+.DS_Store
+*.log
