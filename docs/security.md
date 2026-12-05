@@ -13,7 +13,7 @@ ChatGPT / Claude -> public HTTPS /mcp/ -> tools -> shared source records
 Browser         -> public Flask pages       -> shared source records
 ```
 
-The Render deployment currently loads bundled JSON. Firestore contains the same fictional dataset and server-side reading has been tested separately. Connecting the Render service to Firestore remains pending. Model inference happens in the connected client. Source text returned by a tool becomes available to that client and its model provider.
+The Render deployment reads the fictional dataset from Firestore at startup. A dedicated service account has roles/datastore.viewer in metropolia-mcp-demo. Its key is stored in a Render Secret File outside Git; the importing identity is separate. Restart the service after changing the dataset. Model inference happens in the connected client. Source text returned by a tool becomes available to that client and its model provider.
 
 ### Implemented protections
 

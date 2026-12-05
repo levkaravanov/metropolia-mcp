@@ -9,7 +9,7 @@ A Flask-based MCP server for searching university announcements and coursework w
 
 ## Project status
 
-The MCP server and Flask source website are deployed on Render Free using the bundled fictional JSON corpus. Search and full-source retrieval were verified in both ChatGPT and Claude on 5 December 2026 using MCP Python SDK 1.30.0.
+The MCP server and Flask source website are deployed on Render Free using the fictional corpus stored in Firestore. Search and full-source retrieval were verified in both ChatGPT and Claude on 5 December 2026 using MCP Python SDK 1.30.0.
 
 The demo uses No authentication. Runtime sanitizing and authorization for restricted data are proposed in the security document.
 
@@ -54,7 +54,7 @@ See [setup instructions](docs/setup.md) for local launch and Firestore configura
 - [Public demo](https://metropolia-mcp.onrender.com)
 - MCP endpoint — `https://metropolia-mcp.onrender.com/mcp`
 
-Render Free can take about a minute to wake after inactivity. The deployed service currently reads JSON. The Firestore dataset and server-side reading have been verified separately.
+Render Free can take about a minute to wake after inactivity. The deployed service reads Firestore at startup and builds its search index in memory. Restart the service after importing changes. Public MCP search, full-source retrieval and deadline filters were verified against Firestore on 5 December 2026.
 
 ## Connect and try it
 

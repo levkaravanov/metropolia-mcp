@@ -9,7 +9,7 @@ Browser          -> Flask website        -> Shared data services
 
 Use the official Python MCP SDK for protocol handling. Host its ASGI application alongside Flask through `asgiref.wsgi.WsgiToAsgi`. The top-level ASGI application owns the MCP lifespan and session manager. Run an ASGI server such as Uvicorn. Confirm the exact API against a pinned stable SDK release before implementation.
 
-The server exposes reviewed demo content without authentication. Model inference runs in the connected client. Firestore is the planned persistent document store. Firebase credentials stay server-side.
+The server exposes reviewed demo content without authentication. Model inference runs in the connected client. Firestore is the persistent document store for the public deployment. Firebase credentials stay server-side.
 
 ## Tools
 
@@ -23,7 +23,7 @@ Use explicit JSON schemas and read-only annotations. Return structured content w
 
 ## Search
 
-Start with metadata filters and a bounded lexical index. For semantic multilingual retrieval, add precomputed embeddings and combine lexical and vector rankings. The initial 83-object corpus can be indexed in application memory; Firestore remains the source of persisted data. Reload the index when the dataset version changes. Embeddings require a separately selected model and a reproducible generation step.
+Start with metadata filters and a bounded lexical index. For semantic multilingual retrieval, add precomputed embeddings and combine lexical and vector rankings. The initial 83-object corpus can be indexed in application memory; Firestore remains the source of persisted data. The current index is loaded at process startup; restart the service after importing records or changing the dataset version. Embeddings require a separately selected model and a reproducible generation step.
 
 Avoid re-sending the complete corpus for every user question. Tools return excerpts first, then full sources on demand. A known deadline query can use structured fields directly. Evaluate search with expected source IDs for sample questions before deciding whether embeddings are necessary.
 
@@ -31,7 +31,7 @@ Avoid re-sending the complete corpus for every user question. Tools return excer
 
 Use a `documents` collection with stable demo IDs, source metadata, content_hash, dataset_version and provenance. Seed imports update the same document IDs. Optional embeddings include model and version metadata.
 
-Expose one HTTPS `/mcp` endpoint plus Flask source pages and a health endpoint. Configure public host allowlists, proxy handling and request limits. Preserve MCP response types and streaming through the proxy. Use always-on hosting for the review period. The earlier Render option remains a candidate pending deployment checks.
+Expose one HTTPS `/mcp` endpoint plus Flask source pages and a health endpoint. Configure public host allowlists, proxy handling and request limits. Preserve MCP response types and streaming through the proxy. The demo runs on Render Free, which suspends idle instances and can take about a minute to wake.
 
 ## Official implementation references
 

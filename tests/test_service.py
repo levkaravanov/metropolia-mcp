@@ -21,10 +21,23 @@ def test_pagination_and_validation():
         search_notifications(limit=21)
 
 
-def test_unknown_dates():
+def test_unknown_dates(monkeypatch):
+    from metropolia_mcp import app as service
+    item = {**get_notification("demo-020"), "published_at": None}
+    monkeypatch.setattr(service, "records", {item["id"]: item})
     result = search_notifications(date_from="2026-01-01")
-    assert result["excluded_unknown_dates"] == 83
+    assert result["excluded_unknown_dates"] == 1
     assert result["results"] == []
+
+
+def test_assignment_deadline_filter():
+    result = search_notifications(type="assignment", date_field="due_at",
+                                  date_from="2026-12-07", date_to="2026-12-09", limit=20)
+    assert {row["id"] for row in result["results"]} == {
+        f"demo-{i:03d}" for i in range(61, 70)
+    }
+    assert result["excluded_unknown_dates"] == 0
+    assert get_notification("demo-061")["due_at"] == "2026-12-07T21:59:00Z"
 
 
 def test_mcp_transport_accepts_both_paths():
